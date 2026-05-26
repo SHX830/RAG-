@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# IDE / editor
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local secrets
+.env
+.env.*
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Runtime data
+chroma_db/
+chat_history/
+md5.text
+
+# Logs / local db
+*.log
+*.sqlite3
+
+# Notebook
+.ipynb_checkpoints/
